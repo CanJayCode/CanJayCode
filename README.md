@@ -22,7 +22,7 @@ Computer Engineering student and freelance full-stack developer in Pune. I build
 - **[Decivue](https://decivue.vercel.app)**: a decision-intelligence platform. National finalist at GDG Alphabyte 3.0 (top 16 of 100+ teams). React, Express, Supabase, PostgreSQL row-level security.
 - **[Parchi](https://parchi-lake.vercel.app)**: an offline-first PWA that gives pharmacists a second check on every prescription. Built at HYPNEXIS ’26. React, TypeScript, FHIR R4.
 - **[Shanti Vishva](https://github.com/CanJayCode/rentsac)**: a mobile-first rent and electricity ledger in English and Marathi, with 250+ automated tests. Next.js, Supabase, Vitest.
-- **[Greenergy](https://greenergy-beta.vercel.app)**: an environmental planning dashboard with interactive charts and air-quality monitoring. React, Redux Toolkit, Recharts, D3.
+- **[Greenergy](https://greenergy-beta.vercel.app)**: an environmental planning dashboard for Maharashtra, with a live air-quality heatmap and a plantation calculator. React, Recharts, Leaflet, Firebase.
 - **[Axon](https://frontend-battle-axon.vercel.app)**: a responsive SaaS landing page built in 4 hours at Frontend Battle. [Code](https://github.com/CanJayCode/frontend-battle)
 
 ### Toolkit
