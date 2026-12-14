@@ -4,7 +4,7 @@
 
 <br>
 
-Computer Engineering student and freelance full-stack developer in Pune. I build fast, responsive websites for businesses and pixel-perfect email templates for Dell Technologies.
+Computer Engineering student and freelance full-stack developer in Pune. I build and maintain fast, responsive websites for businesses and pixel-perfect email templates for Dell Technologies.
 
 **Open to internships and freelance projects.**\
 [Portfolio](https://jayeshharihar.vercel.app) · [LinkedIn](https://www.linkedin.com/in/heyjayesh) · [Résumé (PDF)](https://jayeshharihar.vercel.app/jayesh-harihar-resume.pdf)
@@ -12,8 +12,9 @@ Computer Engineering student and freelance full-stack developer in Pune. I build
 ### Client work
 
 - **Zylog GreenShield**: a custom WordPress theme and website, built end to end in PHP and vanilla JavaScript, with custom post types and ACF fields. [greenshield.co.in](https://www.greenshield.co.in)
-- **Spectrum Consultants**: the Blogs & News section of their WordPress site, with case studies, industry news and the blog. [See it live](https://spectrumconsultants.com/blog-and-news/)
+- **Spectrum Consultants**: the Blogs & News section of their WordPress site, with case studies, industry news and the blog. I also maintain the site and publish its new case studies and posts. [See it live](https://spectrumconsultants.com/blog-and-news/)
 - **Phren**: a website for a SEBI-registered investment adviser, designed, built and launched in Next.js. [phren.co.in](https://phren.co.in)
+- **Hrdwyr**: I maintain the website of this AI chip company, a responsive Bootstrap and jQuery site. [hrdwyr.com](https://www.hrdwyr.com)
 - **Dell Technologies**: pixel-perfect Outlook email templates every month, hand-coded from Figma designs.
 
 ### Projects
